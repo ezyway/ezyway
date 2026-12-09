@@ -52,5 +52,5 @@ Based in **Bangalore, India**.
 </picture>
 
 <!--START_SECTION:snake-stats-->
-**Contributions (last year):** 486 total · 54/367 active days · 1.32/day · busiest 47 (2026-08-14) · busiest week 88 (2026-08-30→2026-09-05) · 2d current streak · 6d longest | **Breakdown:** 218 commits · 1 PRs opened · 0 reviews · 0 issues opened · 262 restricted | **PR/Issues:** 2 merged · 0 PRs open · 0 issues closed · 0 issues open | **Impact & reach:** ⭐ 6 stars · 0 forks · 18 repos · 6 followers · 10 following
+**Contributions (last year):** 486 total · 54/368 active days · 1.32/day · busiest 47 (2026-08-14) · busiest week 88 (2026-08-30→2026-09-05) · 0d current streak · 6d longest | **Breakdown:** 218 commits · 1 PRs opened · 0 reviews · 0 issues opened · 262 restricted | **PR/Issues:** 2 merged · 0 PRs open · 0 issues closed · 0 issues open | **Impact & reach:** ⭐ 6 stars · 0 forks · 18 repos · 6 followers · 10 following
 <!--END_SECTION:snake-stats-->
